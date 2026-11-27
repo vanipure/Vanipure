@@ -1,0 +1,6 @@
+{
+  "name": "VaniPure",
+  "description": "VaniPure - Pure Voice & Video Audio Cleaner for creators with direct mic recording, fan noise removal, independent silence cut, and lossless MP4/MP3 export",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

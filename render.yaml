@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: vanipure
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GA_MEASUREMENT_ID
+        value: ""

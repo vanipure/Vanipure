@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Runtime Data & Audio Cache (Don't commit user uploaded/processed audio)
+uploads/
+processed/
+.audio_registry.json
+.registered_users.json
+data_users.json
+
+# Temporary root audio test outputs (keep bundled demo sample)
+/*.wav
+/*.mp3
+!demo/noisy_fan_voice_sample.wav
+
+# System Files
+.DS_Store
+Thumbs.db
